@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: chocolate-for-my-halwa
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
