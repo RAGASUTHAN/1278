@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffd9e6">
+  <title>A Little Chocolate for My Halwa 🍫❤️</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍫</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <button id="soundBtn" class="fab left" aria-label="Turn music on or off">🔇</button>
+  <button id="secretBtn" class="fab right" aria-label="Secret surprise">🤫</button>
+
+  <main>
+    <!-- 1. Welcome -->
+    <section class="screen active" id="welcome">
+      <h1>Hey Abhi! 💗</h1>
+      <p class="lead">Someone has a sweet surprise for you...</p>
+      <div class="giftbox" id="gift1" data-gift></div>
+      <button class="btn" id="openBtn">Open Your Surprise 🎁</button>
+    </section>
+
+    <!-- 2. Halwa -->
+    <section class="screen" id="halwa">
+      <div id="halwaArt" class="halwa-art"></div>
+      <h2>Waittt... Is that my favourite Halwa? 👀</h2>
+      <p class="lead">Yes yes, YOU! Abhi ❤️</p>
+      <p class="warning">⚠️ Warning: This website contains dangerously high levels of cuteness and chocolate.</p>
+      <button class="btn" id="yesBtn">Yes, I'm Halwa 😌</button>
+      <button class="btn alt" id="whoBtn">Who are you calling Halwa? 😂</button>
+      <div class="bubble" id="reply" role="status" hidden></div>
+      <button class="btn choco" id="toChoco" hidden>Show me the chocolates 🍫</button>
+    </section>
+
+    <!-- 3. Chocolates -->
+    <section class="screen" id="chocolates">
+      <h2>Pick your favourites, Halwa 🍫</h2>
+      <p class="lead small">Tap as many as you like. Greedy is allowed today.</p>
+      <div class="grid" id="grid"></div>
+      <p class="count" id="count" role="status">0 selected</p>
+      <button class="btn" id="collectBtn">Collect My Chocolates ❤️</button>
+    </section>
+
+    <!-- 4. Letter -->
+    <section class="screen" id="letter">
+      <h2>Wait, there's a letter for you 💌</h2>
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="env-back"></span>
+        <span class="env-paper">💗</span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal">❤️</span>
+      </button>
+      <p class="hint" id="envHint">Tap the envelope</p>
+      <article class="paper" id="paper" hidden>
+        <p>Dear Abhi,</p>
+        <p>Ennoda chellamaana Halwa ❤️</p>
+        <p>Unakku chocolate venum nu sonniya... adhaan unakkaga indha chinna surprise.</p>
+        <p>Chocolate sweet dhaan, but unna vida sweet illa!</p>
+        <p>Always keep smiling, my Halwa.</p>
+        <p class="sign">With lots of love,<br>Your favourite person ❤️</p>
+      </article>
+      <button class="btn" id="toFinal" hidden>One last surprise 🎁</button>
+    </section>
+
+    <!-- 5. Final -->
+    <section class="screen" id="final">
+      <h1>Surpriseeee, Abhi! ❤️</h1>
+      <div class="giftbox huge" id="gift2" data-gift></div>
+      <p class="lead">Your chocolate collection is ready!</p>
+      <div class="picked" id="picked"></div>
+      <p class="warning">One important condition... Chocolate share pannanum. Illana next time gift cancel! 😂</p>
+      <button class="btn" id="happyBtn">Send My Happiness ❤️</button>
+      <div class="bubble" id="happyMsg" role="status" hidden></div>
+      <button class="btn choco" id="shareBtn" hidden>Tell him my picks 📲</button>
+      <button class="link" id="replayBtn">Play it again ↺</button>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="secretText" hidden>
+    <div class="modal-card">
+      <div class="big-heart">💝</div>
+      <p id="secretText">Halwa, nee dhaan ennoda favourite sweet! ❤️</p>
+      <button class="btn" id="closeModal">Aww, okay 🥹</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
